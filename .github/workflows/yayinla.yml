@@ -20,8 +20,8 @@ jobs:
       - name: Oyun dosyasini al ve dogrula
         run: |
           mkdir site
-          curl -fsSL --retry 3 -o site/index.html https://d2ol7oe51mr4n9.cloudfront.net/user_3JxkGLiayu47IccePZxl3HSn7GP/466e6180-453f-422f-aa47-342da4e51eb3.html
-          echo "d76f31c1949bf979a3e6cd67b0e77f33  site/index.html" | md5sum -c
+          curl -fsSL --retry 3 -o site/index.html https://d2ol7oe51mr4n9.cloudfront.net/user_3JxkGLiayu47IccePZxl3HSn7GP/5b8e5579-fe40-42a5-a65c-05e6bf0f4d30.html
+          echo "0b590582c9013fa1125f7c6ef1a7de58  site/index.html" | md5sum -c
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
